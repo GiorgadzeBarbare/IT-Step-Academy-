@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- data-theme="dark" ხელით არის ჩაწერილი HTML-ში მუქი თემის ჩასართავად -->
+<html lang="ka" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მარცვალი — ყავის სახლი</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ზედა ნავიგაცია -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="brand" href="#">მარცვალი</a>
+            <nav class="nav-links">
+                <a class="nav-link" href="#menu">მენიუ</a>
+                <a class="nav-link" href="#hours">სამუშაო საათები</a>
+                <a class="nav-link" href="#contact">კონტაქტი</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- მთავარი Hero ბლოკი (სათაური და ღილაკი) -->
+        <section class="hero">
+            <span class="hero-badge">სპეციალური მოხალვა</span>
+            <h1 class="title">ყავის სახლი „მარცვალი“</h1>
+            <p class="subtitle">ახლად მოხალული არაბიკა, მშვიდი გარემო და დღის რჩეული სასმელები თბილისის გულში.</p>
+            <button class="btn" type="button">შეკვეთის გაფორმება</button>
+        </section>
+
+        <!-- მენიუს ბარათები (3 ბარათი) -->
+        <section id="menu" class="menu-section">
+            <h2 class="section-title">დღის მენიუ</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <div class="card-top">
+                        <span class="card-tag">კლასიკა</span>
+                        <span class="card-price">6 ₾</span>
+                    </div>
+                    <h3 class="card-title">ესპრესო</h3>
+                    <p class="card-text">ინტენსიური არომატი, მუქი შოკოლადისა და მოხალული თხილის ნოტებით.</p>
+                    <div class="card-meta">100% არაბიკა · 30 მლ</div>
+                </article>
+
+                <article class="card">
+                    <div class="card-top">
+                        <span class="card-tag">რძიანი</span>
+                        <span class="card-price">8 ₾</span>
+                    </div>
+                    <h3 class="card-title">კაპუჩინო</h3>
+                    <p class="card-text">რბილი, კრემოვანი რძის ქაფი და იდეალურად დაბალანსებული გემო.</p>
+                    <div class="card-meta">ორმაგი შოთი · 220 მლ</div>
+                </article>
+
+                <!-- .card--alt კლასზე --radius ტოკენი ლოკალურად არის გადაფარული -->
+                <article class="card card--alt">
+                    <div class="card-top">
+                        <span class="card-tag">რჩეული</span>
+                        <span class="card-price">10 ₾</span>
+                    </div>
+                    <h3 class="card-title">მაჩა ლატე</h3>
+                    <p class="card-text">იაპონური ცერემონიული მწვანე ჩაი და თბილი ნუშის რძე.</p>
+                    <div class="card-meta">უშაქრო · 280 მლ</div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- საიტის ფუთერი -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <span class="brand">მარცვალი</span>
+                <p class="footer-text">ავთენტური ყავის გამოცდილება ყოველდღე, ახლად მოხალული მარცვლებით.</p>
+            </div>
+
+            <div id="hours">
+                <h3 class="footer-heading">სამუშაო საათები</h3>
+                <p class="footer-text">ორშ - პარ: 09:00 - 22:00</p>
+                <p class="footer-text">შაბ - კვი: 10:00 - 23:00</p>
+            </div>
+
+            <div id="contact">
+                <h3 class="footer-heading">კონტაქტი</h3>
+                <p class="footer-text">თბილისი</p>
+                <p class="footer-text">info@martsvali.ge · +995 555 12 34 56</p>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 ყავის სახლი „მარცვალი“</span>
+            <span>ყველა უფლება დაცულია</span>
+        </div>
+    </footer>
+</body>
+
+</html>

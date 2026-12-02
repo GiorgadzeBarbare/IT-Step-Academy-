@@ -1,0 +1,9 @@
+// SCSS ცვლადები
+$brand: #d97706;
+$space: 8px;
+
+// @mixin არგუმენტით ბარათის შიგა დაშორებისთვის (ნაგულისხმევი 24px)
+@mixin card($pad: 24px) {
+  padding: $pad;
+  border-radius: var(--radius);
+}
