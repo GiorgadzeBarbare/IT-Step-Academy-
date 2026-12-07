@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>კოდის აკადემია</title>
+
+  <!-- Play CDN (@tailwindcss/browser@4) - ძველი style.css არ არის დაკავშირებული -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Theme ტოკენები -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-brand: #7c6cff;
+      --radius-card: 16px;
+    }
+  </style>
+
+  <!-- ჩვეულებრივი CSS მხოლოდ @keyframes ანიმაციისთვის -->
+  <style>
+    @keyframes pulse-soft {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.05); }
+    }
+    .animate-pulse-soft {
+      animation: pulse-soft 2s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- სათავო ზოლი (Navbar) -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <a href="#" class="text-xl font-bold text-brand">კოდის აკადემია</a>
+
+      <nav class="flex flex-col md:flex-row items-center gap-2">
+        <a href="#" class="px-4 py-2 rounded-lg font-medium text-slate-700 hover:text-brand hover:bg-brand/10 transition">
+          მთავარი
+        </a>
+        <a href="#courses" class="px-4 py-2 rounded-lg font-medium text-slate-700 hover:text-brand hover:bg-brand/10 transition">
+          კურსები
+        </a>
+        <span class="hidden md:block text-sm text-slate-400 pl-2">ონლაინ სწავლება</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-10 space-y-12">
+
+    <!-- მთავარი სექცია (Hero) -->
+    <section class="text-center space-y-4 py-6">
+      <span class="inline-block px-4 py-1 text-xs font-semibold text-brand bg-brand/10 border border-brand rounded-full animate-pulse-soft">
+        მიღება დაწყებულია
+      </span>
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-900">
+        ისწავლე ვებ-დეველოპმენტი ნულიდან
+      </h1>
+      <p class="max-w-xl mx-auto text-slate-600">
+        პრაქტიკული კურსები თანამედროვე ტექნოლოგიების შესასწავლად და რეალური პროექტების შესაქმნელად.
+      </p>
+    </section>
+
+    <!-- ბარათების სექცია -->
+    <section id="courses" class="space-y-6">
+      <h2 class="text-2xl font-bold text-slate-900">პოპულარული კურსები</h2>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <a href="#register" class="group block p-6 bg-white border border-slate-200 rounded-xl rounded-card shadow-md hover:border-brand hover:-translate-y-1 transition">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand transition">HTML & CSS საფუძვლები</h3>
+            <span class="text-brand font-bold group-hover:translate-x-1 transition-transform">	&#8594;</span>
+          </div>
+          <p class="text-sm text-slate-600">ვებ-გვერდების სტრუქტურის აწყობა და თანამედროვე სტილების მართვა.</p>
+        </a>
+
+        <a href="#register" class="group block p-6 bg-white border border-slate-200 rounded-xl rounded-card shadow-md hover:border-brand hover:-translate-y-1 transition">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand transition">Tailwind CSS</h3>
+            <span class="text-brand font-bold group-hover:translate-x-1 transition-transform">&#8594;</span>
+          </div>
+          <p class="text-sm text-slate-600">სწრაფი და ადაპტიური ინტერფეისების შექმნა utility კლასების დახმარებით.</p>
+        </a>
+
+        <a href="#register" class="group block p-6 bg-white border border-slate-200 rounded-xl rounded-card shadow-md hover:border-brand hover:-translate-y-1 transition">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand transition">JavaScript პროგრამირება</h3>
+            <span class="text-brand font-bold group-hover:translate-x-1 transition-transform">	&#8594;</span>
+          </div>
+          <p class="text-sm text-slate-600">ინტერაქტიული ფუნქციონალის დამატება და დინამიკური ვებ-აპლიკაციები.</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- რეგისტრაციის ბლოკი (State Variants) -->
+    <section id="register" class="p-6 bg-white border border-slate-200 rounded-card shadow-md flex flex-col md:flex-row items-center justify-between gap-4">
+      <div>
+        <h2 class="text-xl font-bold text-slate-900">შემოგვიერთდი ახლავე</h2>
+        <p class="text-sm text-slate-600">აირჩიე სასურველი კურსი და დაიწყე სწავლა დღესვე.</p>
+      </div>
+
+      <!-- ფოკუსის სტილი (focus:) არ უნდა ამოვიღოთ ხელმისაწვდომობის (accessibility) გამო, რათა კლავიატურით (Tab ღილაკით) მოსარგებლე ადამიანებმა დაინახონ, რომელ ელემენტზე იმყოფებიან. -->
+      <div class="flex flex-wrap items-center gap-3">
+        <button
+          type="button"
+          class="px-5 py-3 rounded-lg bg-brand text-white font-semibold
+                 hover:opacity-90 focus:ring-4 focus:ring-purple-300
+                 disabled:opacity-50 disabled:cursor-not-allowed transition cursor-pointer">
+          რეგისტრაცია
+        </button>
+
+        <button
+          type="button"
+          disabled
+          class="px-5 py-3 rounded-lg bg-brand text-white font-semibold
+                 hover:opacity-90 focus:ring-4 focus:ring-purple-300
+                 disabled:opacity-50 disabled:cursor-not-allowed transition">
+          ადგილები შევსებულია
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- გვერდის განლაგება, ბარათები, რესპონსივი და ღილაკების მდგომარეობები სრულად გადავიტანე Tailwind-ის utility კლასებზე. ჩვეულებრივ CSS-ში დავტოვე მხოლოდ @keyframes pulse-soft ანიმაცია, რადგან მრავალსაფეხურიანი საკვანძო კადრები უფრო მარტივად და სუფთად იწერება სტანდარტულ CSS-ში. -->
+
+</body>
+</html>
